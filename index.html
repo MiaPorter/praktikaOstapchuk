@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg text-light sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#top">
+                <img src="images/favicon.png" alt="" class="d-inline-block align-text-top me-2">
+                <img src="images/GameName1.png" alt="Название игры" width="150">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" 
+                    aria-expanded="false" aria-label="Переключатель навигации">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mainTwo">об игре</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mainThree">персонажи</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mainFour">локации</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mainOne container-fliud w-100">
+        <h1>DUMMY</h1>
+        <img class="fadeImage" src="images/farforikMenu1.png" alt="">
+        <img class="arrowRight" src="images/icons8-стрелка-вправо-64.png" alt="">
+        <button href="#mainSix">Скачать</button>
+        <img class="arrowLeft" src="images/icons8-стрелка-64.png" alt="">
+    </div>
+
+    <div class="mainTwo container-fluid w-100" id="mainTwo">
+        <h2>об игре</h2>
+        <div class="mainTwoLeft">
+            <div class="mainTwoLeftLeft panel floating">
+                <p>Найди смысл своего существования.</p>
+            </div>
+            <div class="mainTwoLeftRight panel floating">
+                <p>Помоги другим обрести свободу.</p>
+            </div>
+        </div>
+        <div class="mainTwoMiddle">
+            <img src="images/falling.png" alt="">
+        </div>
+        <div class="mainTwoRight">
+            <div class="mainTwoRightLeft panel floating">
+                <p>Ты - новая переменная в этом мире.</p>
+            </div>
+            <div class="mainTwoRightRight panel floating">
+                <p>Какой выбор сделаешь ты?</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="mainThree container-fliud w-100" id="mainThree">
+        <h2>персонажи</h2>
+            <div class="mainThreeTopLeft">
+                <h3>Бестелесная голограмма голубого цвета.</h3>
+            </div>
+            <div class="mainThreeTopRight">
+                <p>Кажется, неагрессивная сущность. Выглядит обеспокоенной.</p>
+            </div>
+        <div class="mainThreeBottom">
+            <div class="mainThreeLeft">
+                <div class="mainThreeLeftTop reveal delay-1">
+                    <img src="images/characterOne.png" alt="">
+                </div>
+                <div class="mainThreeLeftBottom">
+                    <button>???</button>
+                </div>
+            </div>
+            <div class="mainThreeMiddle">
+                <div class="mainThreeMiddleTop reveal">
+                    <img src="images/characterTwo.png" alt="">
+                </div>
+                <div class="mainThreeMiddleBottom">
+                    <button>???</button>
+                </div>
+            </div>
+            <div class="mainThreeRight">
+                <div class="mainThreeRightTop reveal delay-2">
+                    <img src="images/characterThree.png" alt="">
+                </div>
+                <div class="mainThreeRightBottom">
+                    <button>???</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mainFour container-fliud vh-100">
+        <h2>локации</h2>
+        <div class="mainFourText">
+            <p class="d-block text-center">
+                Исследуй загадочные опустевшие локации. Побеждай агрессивных существ и становись сильнее.<br>Помогай оставшимся живым спастись из этого мертвого мира и выберись сам.
+            </p>
+        </div>
+        <div class="mainFourCarousel w-100 container-fluid" id="mainFour">
+            <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/farforBG1.png" class="d-block w-100" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/gzhechkaBG1.png" class="d-block w-100" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/jannaBG1.png" class="d-block w-100" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mainFive container-fluid">
+    <h2>наши довольные игроки</h2>
+    <div class="reviews-row reviews-row-top">
+        <div class="reviews-track">
+            <div class="review-card">
+                <img src="images/user1.png" alt="">
+                <div>
+                    <h4>Тихонов Артём</h4>
+                    <span>276.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user2.png" alt="">
+                <div>
+                    <h4>Миронова Василиса</h4>
+                    <span>345.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user3.png" alt="">
+                <div>
+                    <h4>Попов Денис</h4>
+                    <span>323.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user4.png" alt="">
+                <div>
+                    <h4>Рудакова София</h4>
+                    <span>347.2 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user5.png" alt="">
+                <div>
+                    <h4>Петрова Евгения</h4>
+                    <span>230.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user6.png" alt="">
+                <div>
+                    <h4>Лапина Вера</h4>
+                    <span>267.9 ч</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <img src="images/user1.png" alt="">
+                <div>
+                    <h4>Тихонов Артём</h4>
+                    <span>276.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user2.png" alt="">
+                <div>
+                    <h4>Миронова Василиса</h4>
+                    <span>345.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user3.png" alt="">
+                <div>
+                    <h4>Попов Денис</h4>
+                    <span>323.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user4.png" alt="">
+                <div>
+                    <h4>Рудакова София</h4>
+                    <span>347.2 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user5.png" alt="">
+                <div>
+                    <h4>Петрова Евгения</h4>
+                    <span>230.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user6.png" alt="">
+                <div>
+                    <h4>Лапина Вера</h4>
+                    <span>267.9 ч</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="mainFiveRows reviews-row reviews-row-bottom">
+        <div class="reviews-track">
+            <div class="review-card">
+                <img src="images/user7.png" alt="">
+                <div>
+                    <h4>Краснова Дарина</h4>
+                    <span>276.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user8.png" alt="">
+                <div>
+                    <h4>Соколов Иван</h4>
+                    <span>345.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user9.png" alt="">
+                <div>
+                    <h4>Савин Михаил</h4>
+                    <span>323.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user10.png" alt="">
+                <div>
+                    <h4>Лазарева Ева</h4>
+                    <span>347.2 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user11.png" alt="">
+                <div>
+                    <h4>Михеева Есения</h4>
+                    <span>230.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user12.png" alt="">
+                <div>
+                    <h4>Денисова Екатерина</h4>
+                    <span>267.9 ч</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <img src="images/user7.png" alt="">
+                <div>
+                    <h4>Краснова Дарина</h4>
+                    <span>276.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user8.png" alt="">
+                <div>
+                    <h4>Соколов Иван</h4>
+                    <span>345.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user9.png" alt="">
+                <div>
+                    <h4>Савин Михаил</h4>
+                    <span>323.7 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user10.png" alt="">
+                <div>
+                    <h4>Лазарева Ева</h4>
+                    <span>347.2 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user11.png" alt="">
+                <div>
+                    <h4>Михеева Есения</h4>
+                    <span>230.6 ч</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <img src="images/user12.png" alt="">
+                <div>
+                    <h4>Денисова Екатерина</h4>
+                    <span>267.9 ч</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mainSix container-fluid" id="mainSix">
+    <h2>скачай сейчас</h2>
+    <div class="download">
+        <button>загрузить для windows</button>
+        <button>загрузить для mac</button>
+    </div>
+</div>
+
+<div class="container footer-slider w-100 mx-auto d-flex justify-content-between align-items-center">
+        <div style="transform: scale(0.8);" class="left-footer d-flex justify-content-center">
+            <a href="#top"><img class="logo toHideName" src="images/favicon.png" alt=""></a>
+            <a href="#top"><img class="logoText" src="images/GameName1.png" alt=""></a>
+        </div>
+        <div class="right-footer d-flex flex-nowrap flex-row align-items-start">
+            <div class="top-footer flex-column w-50">
+                <a href="" class="text-light">loemloh.com</a>
+                <a href="" class="text-light text-decoration-none">loemloh@gmail.com</a>
+            </div>
+            <div class="bottom-footer w-50 d-flex mt-2 justify-content-start align-items-center">
+                <a href="" class="d-block">
+                    <img width="40px" style="margin-right: 7px;" src="images/telegram.png" alt="">
+                </a>
+                <a href="" class="d-block">
+                    <img width="40px" style="margin-right: 7px;" src="images/vk.png" alt="">
+                </a>
+               <a href="" class="d-block">
+                    <img width="40px" style="margin-right: 7px;" src="images/unity.png" alt="">
+               </a>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="java.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
